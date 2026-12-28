@@ -22,7 +22,7 @@ https://jahirkhan7932.github.io/portfolio/
 Open `index.html` in a browser or use VS Code Live Server.
 
 ## Deploy
-GitHub Pages is configured to publish the `main` branch from the repository root.
+In GitHub, open **Settings → Pages** and confirm the source is set to deploy from the `main` branch and `/ (root)`. The public site will update after the Pages deployment completes.
 
 ## Contact
 - Email: jk0280721@gmail.com
