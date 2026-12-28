@@ -1,27 +1,30 @@
-# Jahir Khan — Personal Portfolio
+# Jahir Khan — Developer Portfolio
 
-GitHub-ready portfolio for **Jahir Khan**, Full-Stack Software Developer and B.Tech Computer Science graduate (2026).
+Personal portfolio for **Jahir Khan**, a 2026 B.Tech Computer Science graduate focused on Java backend and full-stack development.
 
-## Included
-- `index.html` — portfolio page
-- `style.css` — responsive styling
-- `script.js` — theme, mobile menu and scroll animations
-- `profile.png` — profile photo
-- `Jahir_Khan_Resume.docx` — resume download
-- `README.md` — setup/deployment instructions
+## Live site
+https://jahirkhan7932.github.io/portfolio/
 
-## Personal links
-- GitHub: https://github.com/Jahirkhan7932
-- LinkedIn: https://www.linkedin.com/in/jahir-khan-79b206322
-- Email: jk0280721@gmail.com
+## Built with
+- Semantic HTML5
+- Responsive CSS
+- Vanilla JavaScript
+- GitHub Pages
+
+## Highlights
+- Java, Spring Boot, Spring Security, REST APIs and MySQL skills
+- Featured full-stack Blog Platform with JWT, RBAC and automated tests
+- Gesture & Voice Control and University Management projects
+- Internship and education timeline
+- Accessible responsive navigation, social metadata and Person structured data
 
 ## Run locally
-Open `index.html` in a browser, or use VS Code + Live Server.
+Open `index.html` in a browser or use VS Code Live Server.
 
-## GitHub Pages
-1. Create a repository such as `portfolio`.
-2. Upload every file in this folder.
-3. Go to **Settings → Pages**.
-4. Choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`.
-6. Save and open the generated Pages URL.
+## Deploy
+GitHub Pages is configured to publish the `main` branch from the repository root.
+
+## Contact
+- Email: jk0280721@gmail.com
+- GitHub: https://github.com/Jahirkhan7932
+- LinkedIn: https://www.linkedin.com/in/jahir-khan-79b206322/
