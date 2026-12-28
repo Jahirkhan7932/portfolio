@@ -6,24 +6,62 @@
   <meta name="theme-color" content="#101311">
   <meta name="description" content="Jahir Khan — Java Developer and Full-Stack Developer. Core Java, Spring Boot, REST APIs, MySQL and React projects.">
   <meta name="author" content="Jahir Khan">
-  <title>Jahir Khan — Java Developer</title>
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://jahirkhan7932.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jahir Khan | Java Backend & Full-Stack Developer">
+  <meta property="og:description" content="Java Developer building secure backend systems with Spring Boot, REST APIs, MySQL and React. Explore projects, skills and experience.">
+  <meta property="og:url" content="https://jahirkhan7932.github.io/portfolio/">
+  <meta property="og:image" content="https://jahirkhan7932.github.io/portfolio/profile.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jahir Khan | Java Developer">
+  <meta name="twitter:description" content="Java, Spring Boot, REST APIs, MySQL and full-stack projects.">
+  <meta name="twitter:image" content="https://jahirkhan7932.github.io/portfolio/profile.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Jahir Khan | Java Backend & Full-Stack Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jahir Khan",
+    "url": "https://jahirkhan7932.github.io/portfolio/",
+    "image": "https://jahirkhan7932.github.io/portfolio/profile.png",
+    "email": "mailto:jk0280721@gmail.com",
+    "jobTitle": "Java Developer",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cuttack",
+      "addressRegion": "Odisha",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://github.com/Jahirkhan7932",
+      "https://www.linkedin.com/in/jahir-khan-79b206322/"
+    ],
+    "knowsAbout": [
+      "Java", "Spring Boot", "Spring Security", "REST APIs",
+      "MySQL", "React", "Hibernate", "JUnit", "Mockito"
+    ]
+  }
+  </script>
 </head>
 <body>
   <div class="site-shell">
-    <header class="topbar">
+    <a class="skip-link" href="#main-content">Skip to content</a>\n    <header class="topbar">
       <a class="wordmark" href="#home" aria-label="Jahir Khan home">J<span>K</span><i>.</i></a>
       <nav class="main-nav" id="mainNav" aria-label="Main navigation">
         <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a>
       </nav>
       <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
-      <button class="menu-button" id="menuButton" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false">☰</button>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="hero section-wrap" id="home">
         <div class="hero-main">
           <p class="kicker"><span class="live-dot"></span> OPEN TO SOFTWARE DEVELOPMENT OPPORTUNITIES</p>
@@ -40,7 +78,7 @@
         </div>
         <aside class="hero-aside">
           <div class="portrait-frame">
-            <img src="profile.png" alt="Jahir Khan">
+            <img src="profile.png" alt="Portrait of Jahir Khan" width="700" height="850" fetchpriority="high" decoding="async">
             <span class="portrait-index">PROFILE / 2026</span>
           </div>
           <div class="aside-note"><span class="note-mark">✳</span><p>Turning ideas into<br><strong>working applications.</strong></p></div>
@@ -133,6 +171,6 @@
     </main>
     <footer><span>© <span id="year"></span> JAHIR KHAN</span><span>DESIGNED & BUILT WITH CARE.</span><a href="#home">BACK TO TOP ↑</a></footer>
   </div>
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
