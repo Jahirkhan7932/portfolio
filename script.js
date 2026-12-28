@@ -1,26 +1,35 @@
-const body=document.body;
-const themeToggle=document.getElementById("themeToggle");
-const menuToggle=document.getElementById("menuToggle");
-const navLinks=document.getElementById("navLinks");
+const menuButton=document.getElementById("menuButton");
+const mainNav=document.getElementById("mainNav");
+const year=document.getElementById("year");
 
-if(localStorage.getItem("portfolio-theme")==="light"){
-  body.classList.add("light");
-  themeToggle.textContent="☀";
+if(year) year.textContent=new Date().getFullYear();
+
+if(menuButton&&mainNav){
+  menuButton.addEventListener("click",()=>{
+    const isOpen=mainNav.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded",String(isOpen));
+    menuButton.setAttribute("aria-label",isOpen?"Close navigation":"Open navigation");
+    menuButton.textContent=isOpen?"×":"☰";
+  });
+  mainNav.querySelectorAll("a").forEach(link=>{
+    link.addEventListener("click",()=>{
+      mainNav.classList.remove("open");
+      menuButton.setAttribute("aria-expanded","false");
+      menuButton.setAttribute("aria-label","Open navigation");
+      menuButton.textContent="☰";
+    });
+  });
 }
-themeToggle.addEventListener("click",()=>{
-  body.classList.toggle("light");
-  const light=body.classList.contains("light");
-  themeToggle.textContent=light?"☀":"☾";
-  localStorage.setItem("portfolio-theme",light?"light":"dark");
-});
-menuToggle.addEventListener("click",()=>{
-  const open=navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded",open);
-});
-document.querySelectorAll(".nav-links a").forEach(a=>a.addEventListener("click",()=>navLinks.classList.remove("open")));
-document.getElementById("year").textContent=new Date().getFullYear();
 
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{if(entry.isIntersecting) entry.target.classList.add("visible");});
-},{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+const animatedItems=document.querySelectorAll(".skill-block,.mini-project,.journey article,.metric-row>div");
+if("IntersectionObserver" in window){
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add("in-view");
+        observer.unobserve(entry.target);
+      }
+    });
+  },{threshold:.12});
+  animatedItems.forEach(item=>observer.observe(item));
+}
